@@ -1,0 +1,10 @@
+^D:\MYPROJECT\ROZUKENLAB\AEROMIND\ARGUS\CMAKELISTS.TXT
+setlocal
+D:\CMake\bin\cmake.exe -SD:/MyProject/RozukenLab/AeroMind/Argus -BD:/MyProject/RozukenLab/AeroMind/Argus/build --check-stamp-file D:/MyProject/RozukenLab/AeroMind/Argus/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

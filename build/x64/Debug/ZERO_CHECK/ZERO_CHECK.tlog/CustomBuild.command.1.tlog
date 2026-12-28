@@ -1,0 +1,10 @@
+^D:\MYPROJECT\ROZUKENLAB\AEROMIND\ARGUS\BUILD\CMAKEFILES\FA47C8862DCCB9209BC5AA1B79C6883B\GENERATE.STAMP.RULE
+setlocal
+D:\CMake\bin\cmake.exe -SD:/MyProject/RozukenLab/AeroMind/Argus -BD:/MyProject/RozukenLab/AeroMind/Argus/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/MyProject/RozukenLab/AeroMind/Argus/build/MiniAI.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

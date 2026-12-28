@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\MyProject\RozukenLab\AeroMind\Argus\build\CMakeFiles\fa47c8862dccb9209bc5aa1b79c6883b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B2E108EA-B9DC-34A7-886B-59D8C46F916A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
